@@ -1,0 +1,7 @@
+interface:
+  display_name: "Follow Builders"
+  short_description: "AI-builder digests from curated feeds"
+  default_prompt: "Use $follow-builders to generate today's AI builders digest in Chinese."
+
+policy:
+  allow_implicit_invocation: true
